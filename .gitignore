@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.swp
+.env
+secrets.yaml
+.idea/
+*.iml

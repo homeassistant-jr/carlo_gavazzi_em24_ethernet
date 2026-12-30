@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Carlo Gavazzi EM24 Ethernet",
+        "description": "Connect to your EM24 energy meter over Modbus TCP.",
+        "data": {
+          "host": "IP address or hostname",
+          "port": "Modbus TCP port",
+          "unit_id": "Modbus unit ID",
+          "name": "Device name",
+          "scan_interval": "Update interval (seconds)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to the EM24. Check the IP address, port and Modbus unit ID."
+    },
+    "abort": {
+      "already_configured": "This EM24 meter is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Configure EM24 Ethernet",
+        "data": {
+          "host": "IP address or hostname",
+          "port": "Modbus TCP port",
+          "unit_id": "Modbus unit ID",
+          "name": "Device name",
+          "scan_interval": "Update interval (seconds)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to the EM24. Check the IP address, port and Modbus unit ID."
+    }
+  }
+}
