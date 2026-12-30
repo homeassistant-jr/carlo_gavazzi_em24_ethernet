@@ -1,0 +1,16 @@
+{
+  "domain": "em24_ethernet",
+  "name": "Carlo Gavazzi EM24 Ethernet",
+  "version": "1.0.0",
+  "config_flow": true,
+  "documentation": "https://github.com/ha-janrm/carlo_gavazzi_em24_ethernet",
+  "issue_tracker": "https://github.com/ha-janrm/carlo_gavazzi_em24_ethernet/issues",
+  "requirements": ["pymodbus>=3.7,<4.0"],
+  "dependencies": [],
+  "after_dependencies": [],
+  "codeowners": ["@ha-janrm"],
+  "iot_class": "local_polling",
+  "integration_type": "device",
+  "categories": ["energy.meters_monitoring"],
+  "connectivity": ["modbus"]
+}
