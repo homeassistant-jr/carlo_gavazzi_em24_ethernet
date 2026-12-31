@@ -3,7 +3,7 @@
   "name": "Carlo Gavazzi EM24 Ethernet",
   "after_dependencies": [],
   "categories": ["energy.meters_monitoring"],
-  "codeowners": ["@ha-janrm"],
+  "codeowners": ["@homeassistant-jr"],
   "config_flow": true,
   "connectivity": ["modbus"],
   "dependencies": [],
