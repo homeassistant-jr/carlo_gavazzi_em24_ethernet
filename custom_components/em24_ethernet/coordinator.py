@@ -7,7 +7,7 @@ from datetime import timedelta
 import logging
 import threading
 
-from homeassistant.core import HomeAssistant, callback
+from homeassistant.core import HomeAssistant
 from homeassistant.helpers.update_coordinator import DataUpdateCoordinator, UpdateFailed
 from pymodbus.client import ModbusTcpClient
 from pymodbus.exceptions import ModbusException
@@ -241,8 +241,12 @@ class Em24DataUpdateCoordinator(DataUpdateCoordinator[dict[str, float | None]]):
 
             raise last_err or ConnectionError(f"Could not read EM24 at {self.host}")
 
-    @callback
-    def async_shutdown(self) -> None:
+    async def async_shutdown(self) -> None:
         """Close the Modbus TCP connection when Home Assistant stops."""
+        await super().async_shutdown()
+        await self.hass.async_add_executor_job(self._close_client)
+
+    def _close_client(self) -> None:
+        """Close the client under the lock, off the event loop."""
         with self._client_lock:
             self._client.close()

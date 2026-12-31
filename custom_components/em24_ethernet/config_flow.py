@@ -149,9 +149,10 @@ class Em24OptionsFlow(OptionsFlow):
                         CONF_UNIT_ID: user_input[CONF_UNIT_ID],
                         CONF_NAME: user_input[CONF_NAME],
                     },
-                    options={CONF_SCAN_INTERVAL: user_input[CONF_SCAN_INTERVAL]},
                 )
-                return self.async_create_entry(data={})
+                return self.async_create_entry(
+                    data={CONF_SCAN_INTERVAL: user_input[CONF_SCAN_INTERVAL]}
+                )
 
         return self.async_show_form(
             step_id="init", data_schema=schema, errors=errors

@@ -7,6 +7,8 @@ import logging
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.const import CONF_HOST, CONF_NAME, CONF_PORT
 from homeassistant.core import HomeAssistant
+from homeassistant.exceptions import ConfigEntryNotReady
+from pymodbus.exceptions import ModbusException
 
 from .const import (
     CONF_SCAN_INTERVAL,
@@ -31,7 +33,12 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
         CONF_SCAN_INTERVAL, entry.data.get(CONF_SCAN_INTERVAL, DEFAULT_SCAN_INTERVAL)
     )
 
-    meter_info = await hass.async_add_executor_job(read_device_info, host, port, unit_id)
+    try:
+        meter_info = await hass.async_add_executor_job(read_device_info, host, port, unit_id)
+    except (ModbusException, OSError) as err:
+        raise ConfigEntryNotReady(
+            f"Could not connect to EM24 at {host}:{port}: {err}"
+        ) from err
     _LOGGER.debug(
         "Connected to %s model=%s serial=%s firmware=%s",
         host,
