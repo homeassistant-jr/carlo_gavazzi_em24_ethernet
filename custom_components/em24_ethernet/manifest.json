@@ -7,10 +7,10 @@
   "config_flow": true,
   "connectivity": ["modbus"],
   "dependencies": [],
-  "documentation": "https://github.com/ha-janrm/carlo_gavazzi_em24_ethernet",
+  "documentation": "https://github.com/homeassistant-jr/carlo_gavazzi_em24_ethernet",
   "integration_type": "device",
   "iot_class": "local_polling",
-  "issue_tracker": "https://github.com/ha-janrm/carlo_gavazzi_em24_ethernet/issues",
+  "issue_tracker": "https://github.com/homeassistant-jr/carlo_gavazzi_em24_ethernet/issues",
   "requirements": ["pymodbus>=3.7,<4.0"],
-  "version": "1.0.0"
+  "version": "1.0.1"
 }

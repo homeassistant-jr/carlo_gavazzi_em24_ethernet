@@ -6,18 +6,18 @@ from and delivery to the grid, total and per-phase power/energy, and supporting
 measurements.
 
 [![Open your Home Assistant instance and start setting up a new integration.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=em24_ethernet)
-[![Validate](https://github.com/ha-janrm/carlo_gavazzi_em24_ethernet/actions/workflows/validate.yml/badge.svg)](https://github.com/ha-janrm/carlo_gavazzi_em24_ethernet/actions/workflows/validate.yml)
+[![Validate](https://github.com/homeassistant-jr/carlo_gavazzi_em24_ethernet/actions/workflows/validate.yml/badge.svg)](https://github.com/homeassistant-jr/carlo_gavazzi_em24_ethernet/actions/workflows/validate.yml)
 
 <!-- ha-marketplace:exclude-start -->
 ## Installation
 
-[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=ha-janrm&repository=carlo_gavazzi_em24_ethernet&category=integration)
+[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=homeassistant-jr&repository=carlo_gavazzi_em24_ethernet&category=integration)
 
 ### HACS / Marketplace (recommended)
 
 1. In Home Assistant, open **HACS → Integrations** (or the **Marketplace**).
 2. Open the three-dot menu (**⋮**) and choose **Custom repositories**.
-3. Add `https://github.com/ha-janrm/carlo_gavazzi_em24_ethernet` with category **Integration**.
+3. Add `https://github.com/homeassistant-jr/carlo_gavazzi_em24_ethernet` with category **Integration**.
 4. Search for **Carlo Gavazzi EM24 Ethernet** and click **Download**.
 5. Restart Home Assistant.
 6. Go to **Settings → Devices & Services → Add Integration** and search for
